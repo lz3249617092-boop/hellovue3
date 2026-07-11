@@ -1,7 +1,25 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+<script lang="ts">
+import Person from './components/Person.vue'
+import Car from './components/Car.vue'
+
+export default {
+  name: 'App',
+  components: {
+    Person,
+    Car
+  }
+}
 </script>
 
 <template>
-  <HelloWorld />
+  <div>
+    <!-- <Person /> -->
+    <Car />
+  </div>
+    
+
 </template>
+
+<style scoped>
+
+</style>
